@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.3 - 2026-12-11
+
+- Update to Go 1.27.5 (GO-2026-7051, CVE-2026-97044)
+- Dependency updates
+
 ## 1.1.2 - 2026-11-12
 
 - Update golang.org/x/image to v0.45.0 (GO-2026-6222)
